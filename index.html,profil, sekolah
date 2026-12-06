@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil SMK Cibening</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #123b68;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+/* NAVBAR */
+nav {
+    background: #0b2949;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #64c5ff;
+}
+
+/* HERO */
+.hero {
+    background: #dcecff;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h2 {
+    color: #123b68;
+    font-size: 35px;
+}
+
+.hero p {
+    margin: 15px auto;
+    max-width: 650px;
+}
+
+.btn {
+    display: inline-block;
+    background: #123b68;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #2465a3;
+}
+
+/* SECTION */
+section {
+    padding: 50px 8%;
+}
+
+.judul {
+    text-align: center;
+    color: #123b68;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* KOTAK */
+.container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+    border-top: 4px solid #2465a3;
+}
+
+.card h3 {
+    color: #123b68;
+    margin-bottom: 12px;
+}
+
+/* PROFIL */
+.profil {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+/* VISI MISI */
+.visi {
+    background: #e5f0ff;
+}
+
+/* FOOTER */
+footer {
+    background: #0b2949;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>SMK CIBENING</h1>
+    <p>Sekolah Menengah Kejuruan</p>
+    <p>Mencetak Generasi Unggul, Terampil, dan Berkarakter</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#profil">Profil</a>
+    <a href="#visimisi">Visi Misi</a>
+    <a href="#jurusan">Jurusan</a>
+    <a href="#fasilitas">Fasilitas</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<!-- BERANDA -->
+<div class="hero" id="beranda">
+    <h2>Selamat Datang di SMK Cibening</h2>
+    <p>
+        Mewujudkan SMK Berkarakter, Berkompeten dan Unggul.
+        
+    </p>
+    <a href="#profil" class="btn">Pelajari Lebih Lanjut</a>
+</div>
+
+<!-- PROFIL -->
+<section id="profil">
+    <h2 class="judul">Profil Sekolah</h2>
+
+    <div class="profil">
+        <h3>SMK Cibening</h3>
+             SMK Cibening adalah sekolah menengah kejuruan swasta di bawah Yayasan Umar Syahir Cibingbin yang berdiri pada tahun 2016 di Kecamatan Cibingbin, Kabupaten Kuningan, Jawa Barat.
+        </>
+        <br>
+        <p>
+            Sekolah berupaya menciptakan lingkungan
+            belajar yang nyaman, disiplin, kreatif,
+            dan mendukung perkembangan potensi siswa.
+        </p>
+        <br>
+        <p><b>Nama Sekolah:</b> SMK Cibening</p>
+        <p><b>Jenjang:</b>Sekolah Menengah Kejuruan (SMK)</p>
+        <p><b>Status:</b> [sekolah Swasta aktif dengan Akreditasi B dan NPSN 69942119]</p>
+        <p><b>Alamat:</b> [Jl. Raya Desa Cibingbin, Desa/Kelurahan Cibingbin, Kecamatan Cibingbin, Kabupaten Kuningan, Jawa Barat 45587]</p>
+    </div>
+</section>
+
+<!-- VISI MISI -->
+<section class="visi" id="visimisi">
+    <h2 class="judul">Visi dan Misi</h2>
+
+    <div class="container">
+        <div class="card">
+            <h3>Visi</h3>
+            <p>
+               Mewujudkan insan yang religius, terampil, 
+              berkarakter, menguasai ilmu dan teknologi, serta unggul dalam bekerja.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Misi</h3>
+            <p>
+                1. Menumbuhkan kegiatan bernuansa agamis, berbudaya, dan berbudi pekerti luhur.
+                <br>
+                2. Meningkatkan disiplin dan menumbuhkan karakter terhadap norma yang berlaku.
+                <br>
+                3. Mewujudkan pembelajaran yang efektif, kreatif, dan inovatif.
+                <br>
+                4.Mewujudkan SMK yang berwawasan global dan berdaya saing dalam IPTEK.
+                <br>
+                5.Mewujudkan lulusan SMK yang bermutu serta unggul dalam bekerja.
+                <br>
+                6.Menjalin kerjasama dengan dunia usaha dan dunia industri (DuDi) serta masyarakat.
+                <br>
+                7.Menumbuhkan jiwa kewirausahaan bagi warga sekolah.
+                <br>
+                8.Meningkatkan potensi, kemampuan serta komitmen tenaga pendidik dan kependidikan dalam bekerja.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- JURUSAN -->
+<section id="jurusan">
+    <h2 class="judul">Program Keahlian</h2>
+
+    <div class="container">
+        <div class="card">
+            <h3>Teknik Komputer dan Jaringan</h3>
+            <p>
+                Mempelajari komputer, jaringan internet,
+                instalasi jaringan, dan perawatan komputer.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Akutansi</h3>
+            <p>
+                proses mengidentifikasi, mengukur, mencatat, menggolongkan, meringkas, menganalisis,
+              dan melaporkan transaksi keuangan suatu entitas (seperti perusahaan, organisasi, atau individu) 
+              untuk menghasilkan informasi ekonomi yang membantu pengambilan keputusan.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Teknik Sepeda Motor</h3>
+            <p>
+                yaitu jurusan kejuruan yang mempelajari cara merawat, memperbaiki, mendiagnosis kerusakan, 
+              dan mengelola usaha terkait sepeda motor
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- FASILITAS -->
+<section id="fasilitas" class="visi">
+    <h2 class="judul">Fasilitas Sekolah</h2>
+
+    <div class="container">
+        <div class="card">
+            <h3>Ruang Kelas</h3>
+            <p>Tempat kegiatan belajar mengajar.</p>
+        </div>
+
+        <div class="card">
+            <h3>Lab Komputer</h3>
+            <p>Tempat praktik komputer dan teknologi.</p>
+        </div>
+
+        <div class="card">
+            <h3>Perpustakaan</h3>
+            <p>Tempat membaca dan mencari ilmu.</p>
+        </div>
+
+        <div class="card">
+            <h3>Lapangan</h3>
+            <p>Tempat kegiatan olahraga dan upacara.</p>
+        </div>
+    </div>
+</section>
+
+<!-- EKSTRAKURIKULER -->
+<section>
+    <h2 class="judul">Ekstrakurikuler</h2>
+
+    <div class="container">
+        <div class="card">
+            <h3>Pramuka</h3>
+            <p>Melatih kedisiplinan dan kemandirian.</p>
+        </div>
+
+        <div class="card">
+            <h3>Irma</h3>
+            <p>kegiatan ekstrakurikuler keagamaan Islam di sekolah
+              yang merupakan singkatan dari Ikatan Remaja Masjid.</p>
+        </div>
+
+        <div class="card">
+            <h3>Paskibra</h3>
+            <p>Melatih tanggung jawab dan kepemimpinan.</p>
+        </div>
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="visi">
+    <h2 class="judul">Kontak Sekolah</h2>
+
+    <div class="profil">
+        <p><b>Nama:</b> SMK Cibening</p>
+        <p><b>Alamat:</b> [ Jl. Raya Desa Cibingbin, Kec. Cibingbin, Kab. Kuningan, Jawa Barat 45587 (NPSN: 69942119)]</p>
+        <p><b>Email:</b> [surat.smkcibening@gmail.com]</p>
+        <p><b>Telepon:</b> [+(62) 857-2432-9970]</p>
+        <p><b>Website:</b> Profil SMK Cibening</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>SMK CIBENING</h3>
+    <p>Mencetak Generasi Unggul dan Berprestasi</p>
+    <p>&copy; 2026 SMK Cibening. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
